@@ -1,1 +1,3 @@
-Welcome to the archimateviewer wiki!
+Welcome to the ArchiMate Viewer wiki!
+
+
